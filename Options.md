@@ -64,6 +64,6 @@ default: ```true```
 
 default: ```5```
 
-**onInit** - a callback executed after Particleground initializes.
+**onInit** - a callback executed after DaisyJS initializes.
 
-**onDestroy** - a callback executed after Particleground is destroyed.
+**onDestroy** - a callback executed after DaisyJS is destroyed.
