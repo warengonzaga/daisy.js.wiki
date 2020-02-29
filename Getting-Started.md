@@ -17,3 +17,7 @@ Minified Version
 ```
 
 If you don't wish to use the CDN version, you can just use the production-ready version in the root of the repository.
+
+---
+
+If you find this wiki helpful please consider [buying me a cup of coffee](https://www.buymeacoffee.com/warengonzaga).
