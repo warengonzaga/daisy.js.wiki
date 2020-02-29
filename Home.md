@@ -21,7 +21,3 @@ For the complete list [please visit this](https://github.com/WarenGonzaga/daisy.
 DaisyJS can be easily control using public methods which is handy in some cases.
 
 Check the full list of public [methods available for DaisyJS](https://github.com/WarenGonzaga/daisy.js/wiki/Methods).
-
----
-
-If you find this wiki helpful please consider [buying me a cup of coffee](https://www.buymeacoffee.com/warengonzaga).
