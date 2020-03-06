@@ -1,4 +1,4 @@
-Welcome to DaisyJS Official Wiki!
+## DaisyJS | Official Wiki
 
 ### What is DaisyJS?
 
